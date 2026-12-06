@@ -1350,6 +1350,46 @@
         "duration":  "04:58",
         "intro":  1500,
         "hasColoring":  false
+    },
+    {
+        "id":  170,
+        "title":  "Історія 1. Будиночок у лісі",
+        "reader":  "Злата Огнєвіч",
+        "duration":  "05:47",
+        "intro":  0,
+        "hasColoring":  false
+    },
+    {
+        "id":  171,
+        "title":  "Історія 2. Старі двері",
+        "reader":  "Марія Рудинська",
+        "duration":  "03:32",
+        "intro":  0,
+        "hasColoring":  false
+    },
+    {
+        "id":  172,
+        "title":  "Історія 3. Не так швидко",
+        "reader":  "Монатік",
+        "duration":  "04:10",
+        "intro":  0,
+        "hasColoring":  false
+    },
+    {
+        "id":  173,
+        "title":  "Історія 4. мілива спроба",
+        "reader":  "Артур Дронь",
+        "duration":  "04:09",
+        "intro":  0,
+        "hasColoring":  false
+    },
+    {
+        "id":  174,
+        "title":  "Історія 5. Таємний сховок",
+        "reader":  "Леся Нікітюк",
+        "duration":  "06:36",
+        "intro":  0,
+        "hasColoring":  false
     }
 ]
 
