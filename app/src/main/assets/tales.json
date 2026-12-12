@@ -1390,6 +1390,62 @@
         "duration":  "06:36",
         "intro":  2000,
         "hasColoring":  false
+    },
+    {
+        "id":  175,
+        "title":  "Історія  6. Я сам!",
+        "reader":  "Соломія Лавна",
+        "duration":  "05:24",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  176,
+        "title":  "Історія  7. Важлива справа",
+        "reader":  "Віталій Ажнов",
+        "duration":  "05:36",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  177,
+        "title":  "Історія  8. Стук-грюк",
+        "reader":  "ONUKA",
+        "duration":  "05:11",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  178,
+        "title":  "Історія  9. Не дивись!",
+        "reader":  "Дмитро Козацький",
+        "duration":  "05:32",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  179,
+        "title":  "Історія 10. Кольорова стіна",
+        "reader":  "Софія Походяща",
+        "duration":  "04:21",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  180,
+        "title":  "Історія 11. Переведемо подих",
+        "reader":  "Інна Мірошниченко",
+        "duration":  "06:06",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  181,
+        "title":  "Історія 12. Поличка для мрій",
+        "reader":  "Дмитро Сова",
+        "duration":  "05:05",
+        "intro":  2000,
+        "hasColoring":  false
     }
 ]
 
