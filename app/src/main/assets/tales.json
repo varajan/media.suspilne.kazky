@@ -1446,6 +1446,54 @@
         "duration":  "05:05",
         "intro":  2000,
         "hasColoring":  false
+    },
+    {
+        "id":  182,
+        "title":  "Загублена мелодія",
+        "reader":  "Даша Астаф’єва",
+        "duration":  "05:39",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  183,
+        "title":  "Встигнути все",
+        "reader":  "Петро Мосійчук з Ліаною",
+        "duration":  "04:36",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  184,
+        "title":  "Який затишний будиночок!",
+        "reader":  "Сергій Притула",
+        "duration":  "03:57",
+        "intro": 2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  185,
+        "title":  "Місце біля вікна",
+        "reader":  "Валентина Хамайко",
+        "duration":  "05:45",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  186,
+        "title":  "Гостьова книга",
+        "reader":  "Дар'я Легейда-Сова",
+        "duration":  "05:51",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  187,
+        "title":  "Тік-так",
+        "reader":  "Олександр Март",
+        "duration":  "03:58",
+        "intro":  2000,
+        "hasColoring":  false
     }
 ]
 
