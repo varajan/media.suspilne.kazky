@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="requiredSpace">1113</string>
+  <string name="requiredSpace">1249</string>
   <string name="settingsUrl">https://github.com/varajan/media.suspilne.kazky/raw/master/app/src/main/res/settings</string>
   <string name="taleUrl">https://github.com/varajan/media.suspilne.kazky/raw/master/tales/%02d.mp3</string>
   <string name="coloringUrl">https://github.com/varajan/media.suspilne.kazky/raw/master/colorings/%03d.jpg</string>
@@ -19,7 +19,7 @@
   <string name="info">Про програму</string>
   <string name="description">
         Версія %s\n\n
-        [Казки] — півтори сотні казок: слухайте, шукайте за назвою чи іменем казкаря, фільтруйте за категоріями, показуйте лише улюблені та позначайте казки як \'улюблені\'.
+        [Казки] — майже дві сотні казок: слухайте, шукайте за назвою чи іменем казкаря, фільтруйте за категоріями, показуйте лише улюблені та позначайте казки як \'улюблені\'.
         Збережені на пристрої казки позначені значком 💾\n\n
 
         [Казкарі] — шукайте за іменем та відкривайте всі казки казкаря в один клік.\n\n
