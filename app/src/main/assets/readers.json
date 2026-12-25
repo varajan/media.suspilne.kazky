@@ -210,6 +210,11 @@
         "description":  "Співачка, акторка"
     },
     {
+        "id":  "mariia_stopnyk",
+        "name":  "Марія Стопник",
+        "description":  "Українська акторка театру і кіно, співачка"
+    },
+    {
         "id":  "mariya_rudinska",
         "name":  "Марія Рудинська",
         "description":  "Українська акторка театру і кіно"
@@ -268,6 +273,11 @@
         "id":  "nina_matvienko",
         "name":  "Ніна Матвієнко",
         "description":  "Співачка, акторка, народна артистка України"
+    },
+    {
+        "id":  "oksana_borovets",
+        "name":  "Оксана Боровець та Марія-Вікторія",
+        "description":  "Авторка казкок та її донька"
     },
     {
         "id":  "oksana_grynko",
@@ -340,6 +350,11 @@
         "description":  "Воїн 66-ї ОМБр після реабілітації читає казку з донечкою"
     },
     {
+        "id":  "povin",
+        "name":  "Povin'",
+        "description":  "Співачка, авторка пісень, переможниця 'Фабрики зірок'"
+    },
+    {
         "id":  "roman_yasynovsky",
         "name":  "Роман Ясиновський",
         "description":  "Актор"
@@ -373,6 +388,11 @@
         "id":  "sergii_kolos",
         "name":  "Сергій Колос",
         "description":  "Фронтмен гурту 'Фіолет'"
+    },
+    {
+        "id":  "sergii_lipko",
+        "name":  "Сергій Ліпко",
+        "description":  "Український стендап-комік, сценарист, військовослужбовець"
     },
     {
         "id":  "sergii_tanchynets",
@@ -438,6 +458,11 @@
         "id":  "vitaliia",
         "name":  "Vitaliia",
         "description":  "Співачка, скрипалька та авторка пісень"
+    },
+    {
+        "id":  "vitaliia_and_yaroslav",
+        "name":  "Vitaliia та Ярослав Дмитрович",
+        "description":  "Співачка та дідусь-різьбяр, зірки соцмереж та волонтери"
     },
     {
         "id":  "vitaliy_anzhov",
