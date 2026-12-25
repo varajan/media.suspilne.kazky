@@ -1502,5 +1502,45 @@
         "duration":  "03:21",
         "intro":  2000,
         "hasColoring":  false
+    },
+    {
+        "id":  189,
+        "title":  "Історія 20. Коли комусь сумно",
+        "reader":  "Марія Стопник",
+        "duration":  "04:34",
+        "intro":  0,
+        "hasColoring":  false
+    },
+    {
+        "id":  190,
+        "title":  "Історія 21. Запах дому",
+        "reader":  "Povin'",
+        "duration":  "04:22",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  191,
+        "title":  "Історія 22. Запрошення",
+        "reader":  "Сергій Ліпко",
+        "duration":  "04:29",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  192,
+        "title":  "Історія 23. Сніговик",
+        "reader":  "Vitaliia та Ярослав Дмитрович",
+        "duration":  "04:43",
+        "intro":  2000,
+        "hasColoring":  false
+    },
+    {
+        "id":  193,
+        "title":  "Історія 24. Ще один вогник",
+        "reader":  "Оксана Боровець та Марія-Вікторія",
+        "duration":  "05:41",
+        "intro":  2000,
+        "hasColoring":  false
     }
 ]
