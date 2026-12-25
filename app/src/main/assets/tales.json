@@ -1500,7 +1500,7 @@
         "title":  "Історія 19. Велика знахідка",
         "reader":  "Антон Тимошенко",
         "duration":  "03:21",
-        "intro":  2000,
+        "intro":  900,
         "hasColoring":  false
     },
     {
@@ -1508,7 +1508,7 @@
         "title":  "Історія 20. Коли комусь сумно",
         "reader":  "Марія Стопник",
         "duration":  "04:34",
-        "intro":  0,
+        "intro":  2000,
         "hasColoring":  false
     },
     {
@@ -1516,7 +1516,7 @@
         "title":  "Історія 21. Запах дому",
         "reader":  "Povin'",
         "duration":  "04:22",
-        "intro":  2000,
+        "intro":  900,
         "hasColoring":  false
     },
     {
@@ -1524,7 +1524,7 @@
         "title":  "Історія 22. Запрошення",
         "reader":  "Сергій Ліпко",
         "duration":  "04:29",
-        "intro":  2000,
+        "intro":  900,
         "hasColoring":  false
     },
     {
@@ -1532,7 +1532,7 @@
         "title":  "Історія 23. Сніговик",
         "reader":  "Vitaliia та Ярослав Дмитрович",
         "duration":  "04:43",
-        "intro":  2000,
+        "intro":  900,
         "hasColoring":  false
     },
     {
@@ -1540,7 +1540,7 @@
         "title":  "Історія 24. Ще один вогник",
         "reader":  "Оксана Боровець та Марія-Вікторія",
         "duration":  "05:41",
-        "intro":  2000,
+        "intro":  900,
         "hasColoring":  false
     }
 ]
