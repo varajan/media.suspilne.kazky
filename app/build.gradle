@@ -10,7 +10,7 @@ android {
         minSdk = 26
         targetSdk 36
         versionCode 152
-        versionName "4.169.0"
+        versionName "4.193.0"
 
         resourceConfigurations += ['uk', 'en']
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
