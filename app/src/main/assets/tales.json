@@ -1542,5 +1542,13 @@
         "duration":  "05:41",
         "intro":  900,
         "hasColoring":  false
+    },
+    {
+        "id":  194,
+        "title":  "Вовченя і різдвяна карусель",
+        "reader":  "Нікіта Кісельов",
+        "duration":  "07:07",
+        "intro":  1500,
+        "hasColoring":  false
     }
 ]
