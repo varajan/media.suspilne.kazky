@@ -1550,5 +1550,85 @@
         "duration":  "07:07",
         "intro":  1500,
         "hasColoring":  false
+    },
+    {
+        "id":  195,
+        "title":  "Серія  1. Бджолиний дім",
+        "reader":  "VLADA K",
+        "duration":  "06:00",
+        "intro":  5000,
+        "hasColoring":  false
+    },
+    {
+        "id":  196,
+        "title":  "Серія  2. Варення з літа",
+        "reader":  "VLADA K",
+        "duration":  "06:53",
+        "intro":  4500,
+        "hasColoring":  false
+    },
+    {
+        "id":  197,
+        "title":  "Серія  3. Пі Пі вирощує хліб",
+        "reader":  "VLADA K",
+        "duration":  "08:32",
+        "intro":  4500,
+        "hasColoring":  false
+    },
+    {
+        "id":  198,
+        "title":  "Серія  4. Хто варить найсмачніший борщ?",
+        "reader":  "VLADA K",
+        "duration":  "07:26",
+        "intro":  3500,
+        "hasColoring":  false
+    },
+    {
+        "id":  199,
+        "title":  "Серія  5. Бабусині вареники",
+        "reader":  "VLADA K",
+        "duration":  "05:30",
+        "intro":  4500,
+        "hasColoring":  false
+    },
+    {
+        "id":  200,
+        "title":  "Серія  6. Сніданок для мами",
+        "reader":  "VLADA K",
+        "duration":  "05:30",
+        "intro":  4000,
+        "hasColoring":  false
+    },
+    {
+        "id":  201,
+        "title":  "Серія  7. Кислий день",
+        "reader":  "VLADA K",
+        "duration":  "05:37",
+        "intro":  4000,
+        "hasColoring":  false
+    },
+    {
+        "id":  202,
+        "title":  "Серія  8. Казка про сіль",
+        "reader":  "VLADA K",
+        "duration":  "05:41",
+        "intro":  5000,
+        "hasColoring":  false
+    },
+    {
+        "id":  203,
+        "title":  "Серія  9. Секрет бабусиної кухні",
+        "reader":  "VLADA K",
+        "duration":  "05:56",
+        "intro":  4000,
+        "hasColoring":  false
+    },
+    {
+        "id":  204,
+        "title":  "Серія 10. Пі Пі у світі трав",
+        "reader":  "VLADA K",
+        "duration":  "06:24",
+        "intro":  5000,
+        "hasColoring":  false
     }
 ]
