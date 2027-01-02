@@ -9,7 +9,7 @@ android {
         applicationId "media.suspilne.kazky"
         minSdk = 26
         targetSdk 36
-        versionCode 153
+        versionCode 154
         versionName "4.204.0"
 
         resourceConfigurations += ['uk', 'en']
