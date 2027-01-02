@@ -91,9 +91,14 @@ foreach ($tale in $existingTales) {
         }
     }
 }
-
 # add new items to the existed ones
-$allTales    = @($existingTales) + @($newTales)
+$allTales = @($existingTales) + @($newTales)
+
+# update coloring status for all tales
+foreach ($tale in $allTales) {
+    $tale.hasColoring = $coloringIds -contains [int]$tale.id
+}
+
 $sortedTales = $allTales | Sort-Object -Property { [int]$_.id }
 
 # save file

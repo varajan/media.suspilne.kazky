@@ -1365,7 +1365,7 @@
         "reader":  "Марія Рудинська",
         "duration":  "03:32",
         "intro":  3000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  172,
@@ -1373,7 +1373,7 @@
         "reader":  "Монатік",
         "duration":  "04:10",
         "intro":  1500,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  173,
@@ -1381,7 +1381,7 @@
         "reader":  "Артур Дронь",
         "duration":  "04:09",
         "intro":  2000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  174,
@@ -1389,7 +1389,7 @@
         "reader":  "Леся Нікітюк",
         "duration":  "06:36",
         "intro":  2000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  175,
@@ -1461,7 +1461,7 @@
         "reader":  "Петро Мосійчук з Ліаною",
         "duration":  "04:36",
         "intro":  2000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  184,
@@ -1477,7 +1477,7 @@
         "reader":  "Валентина Хамайко",
         "duration":  "05:45",
         "intro":  2000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  186,
@@ -1485,7 +1485,7 @@
         "reader":  "Дар'я Легейда-Сова",
         "duration":  "05:51",
         "intro":  2000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  187,
@@ -1493,7 +1493,7 @@
         "reader":  "Олександр Март",
         "duration":  "03:58",
         "intro":  2000,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  188,
@@ -1533,7 +1533,7 @@
         "reader":  "Vitaliia та Ярослав Дмитрович",
         "duration":  "04:43",
         "intro":  900,
-        "hasColoring":  false
+        "hasColoring":  true
     },
     {
         "id":  193,
@@ -1541,6 +1541,94 @@
         "reader":  "Оксана Боровець та Марія-Вікторія",
         "duration":  "05:41",
         "intro":  900,
+        "hasColoring":  false
+    },
+    {
+        "id":  194,
+        "title":  "Вовченя і різдвяна карусель",
+        "reader":  "Нікіта Кісельов",
+        "duration":  "07:07",
+        "intro":  1500,
+        "hasColoring":  false
+    },
+    {
+        "id":  195,
+        "title":  "Серія  1. Бджолиний дім",
+        "reader":  "VLADA K",
+        "duration":  "06:00",
+        "intro":  5000,
+        "hasColoring":  false
+    },
+    {
+        "id":  196,
+        "title":  "Серія  2. Варення з літа",
+        "reader":  "VLADA K",
+        "duration":  "06:53",
+        "intro":  4500,
+        "hasColoring":  false
+    },
+    {
+        "id":  197,
+        "title":  "Серія  3. Пі Пі вирощує хліб",
+        "reader":  "VLADA K",
+        "duration":  "08:32",
+        "intro":  4500,
+        "hasColoring":  false
+    },
+    {
+        "id":  198,
+        "title":  "Серія  4. Хто варить найсмачніший борщ?",
+        "reader":  "VLADA K",
+        "duration":  "07:26",
+        "intro":  3500,
+        "hasColoring":  false
+    },
+    {
+        "id":  199,
+        "title":  "Серія  5. Бабусині вареники",
+        "reader":  "VLADA K",
+        "duration":  "05:30",
+        "intro":  4500,
+        "hasColoring":  false
+    },
+    {
+        "id":  200,
+        "title":  "Серія  6. Сніданок для мами",
+        "reader":  "VLADA K",
+        "duration":  "05:30",
+        "intro":  4000,
+        "hasColoring":  false
+    },
+    {
+        "id":  201,
+        "title":  "Серія  7. Кислий день",
+        "reader":  "VLADA K",
+        "duration":  "05:37",
+        "intro":  4000,
+        "hasColoring":  false
+    },
+    {
+        "id":  202,
+        "title":  "Серія  8. Казка про сіль",
+        "reader":  "VLADA K",
+        "duration":  "05:41",
+        "intro":  5000,
+        "hasColoring":  false
+    },
+    {
+        "id":  203,
+        "title":  "Серія  9. Секрет бабусиної кухні",
+        "reader":  "VLADA K",
+        "duration":  "05:56",
+        "intro":  4000,
+        "hasColoring":  false
+    },
+    {
+        "id":  204,
+        "title":  "Серія 10. Пі Пі у світі трав",
+        "reader":  "VLADA K",
+        "duration":  "06:24",
+        "intro":  5000,
         "hasColoring":  false
     }
 ]
